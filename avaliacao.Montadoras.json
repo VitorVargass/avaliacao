@@ -1,0 +1,35 @@
+[{
+  "_id": {
+    "$oid": "68fc2856be2c564421fa5b5f"
+  },
+  "Montadora": "Chevrolet",
+  "Pais": "EUA"
+},
+{
+  "_id": {
+    "$oid": "68fc2856be2c564421fa5b60"
+  },
+  "Montadora": "Volkswagen",
+  "Pais": "Alemanhã"
+},
+{
+  "_id": {
+    "$oid": "68fc2856be2c564421fa5b61"
+  },
+  "Montadora": "Renault",
+  "Pais": "França"
+},
+{
+  "_id": {
+    "$oid": "68fc2856be2c564421fa5b62"
+  },
+  "Montadora": "Ford",
+  "Pais": "EUA"
+},
+{
+  "_id": {
+    "$oid": "68fc2856be2c564421fa5b63"
+  },
+  "Montadora": "Honda",
+  "Pais": "Japão"
+}]
